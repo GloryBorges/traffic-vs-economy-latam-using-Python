@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data (archivos grandes - ajustar según necesites)
+# data/raw/*.csv
+# data/raw/*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# TripleTen specific (por si acaso)
+*feedback*.txt
+*solution*.ipynb
+*rubric*.pdf
